@@ -9,9 +9,10 @@ Stdlib only, no network, deterministic.
 import os
 
 ENTRY_TEXT = (
-    "Tomorrow BTC surrenders the relief rally and slides toward $45,500 "
-    "as traders sell ahead of the Fed meeting opening December 8, with a 25bp "
-    "hike for December 9 already fully priced and the 2027 dot plot looming. "
+    "Tomorrow BTC gives back its relief rally and slides toward $45,500 "
+    "from about $47,400 as traders sell ahead of the Fed meeting opening "
+    "December 8, with a 25bp hike for December 9 already fully priced and "
+    "the 2027 dot plot looming. "
     "The call is dead if BTC closes the day above $49,400."
 )
 

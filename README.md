@@ -4,9 +4,9 @@ An entry for the make.fun competition **BTC Tomorrow: Sharpest Price Call Wins**
 
 ## The call
 
-> Tomorrow BTC surrenders the relief rally and slides toward $45,500 as traders sell ahead of the Fed meeting opening December 8, with a 25bp hike for December 9 already fully priced and the 2027 dot plot looming. The call is dead if BTC closes the day above $49,400.
+> Tomorrow BTC gives back its relief rally and slides toward $45,500 from about $47,400 as traders sell ahead of the Fed meeting opening December 8, with a 25bp hike for December 9 already fully priced and the 2027 dot plot looming. The call is dead if BTC closes the day above $49,400.
 
-Thesis: after a ~23–27% weekly crash, BTC's rebound stalls under the $49,387 weekly pivot; the Fed meeting opening December 8 gives sellers the excuse to fade the relief rally into a fully-priced December 9 hike. One direction, one target ($45,500), one catalyst (FOMC), one checkable invalidation (daily close above $49,400).
+Thesis: after a ~23–27% weekly crash, BTC's rebound stalls under the $49,387 weekly pivot — at the Dec 7 open it trades near $47,400 (24h range $45,846–$48,737), still below the pivot and above the $45,500 target, so both levels hold; the Fed meeting opening December 8 gives sellers the excuse to fade the relief rally into a fully-priced December 9 hike. One direction, one target ($45,500), one catalyst (FOMC), one checkable invalidation (daily close above $49,400).
 
 ## Run it
 
@@ -19,7 +19,7 @@ Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox ex
 
 ## Gate
 
-The program self-validates before writing: the call must be 1–400 UTF-8 characters, 1–2 sentences, and must name both the $45,500 target and the $49,400 invalidation level. The submitted call is 265 characters in 2 sentences.
+The program self-validates before writing: the call must be 1–400 UTF-8 characters, 1–2 sentences, and must name both the $45,500 target and the $49,400 invalidation level. The submitted call is 284 characters in 2 sentences.
 
 ## License
 
